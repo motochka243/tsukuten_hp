@@ -1,0 +1,375 @@
+@media (max-width: 1200px) {
+
+    .header {
+        background: linear-gradient(
+            to right,
+            #f3e9e3 410px,
+            #df7a94
+        );
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+
+    .panel {
+        height: min(160px, 35vw);
+    }
+
+    .panel h2 {
+        font-size: 21px;
+    }
+}
+
+
+
+
+/* -----------------------------------------
+スマホナビ
+----------------------------------------- */
+
+.mobile-nav {
+ display: flex;
+ flex-direction: column;
+
+ max-height: 0;
+
+ overflow: hidden;
+
+ background: linear-gradient(to right, #f3e9e3 20%, #e7a6b3);
+
+ transition: max-height 0.5s ease;
+}
+
+.mobile-nav a {
+ display: block;
+
+ padding: 17px 32px;
+
+ color: #132666;
+ text-decoration: none;
+
+ font-size: 15px;
+ font-weight: 600;
+
+ border-top: 1px solid #ffffff;
+}
+
+.mobile-nav a:active {
+ background: rgba(0, 0, 0, 0.05);
+}
+
+.mobile-nav.active {
+ max-height: 600px;
+}
+
+
+
+/* =========================================================
+   スマートフォン
+========================================================= */
+
+@media (max-width: 700px) {
+
+    /* -----------------------------------------
+       共通
+    ----------------------------------------- */
+
+    .sp-br {
+        display: inline;
+    }
+
+
+    /* -----------------------------------------
+       コンテンツ
+    ----------------------------------------- */
+
+    .content-section {
+        margin: 10px auto;
+        padding: 16px 0;
+    }
+
+
+    .content-section h2 {
+        margin: 16px 32px;
+
+        font-size: 5vw;
+    }
+
+    .content-section h3 {
+        margin: 16px 32px;
+
+        font-size: 3.5vw;
+    }
+
+    .content-section p {
+        margin: 16px 32px;
+
+        font-size: min(3vw, 16px);
+    }
+
+    .content-section ul {
+        margin: 16px 48px;
+    }
+
+    .content-section li {
+        font-size: min(3vw, 16px);
+    }
+
+
+    /* -----------------------------------------
+       ヘッダー
+    ----------------------------------------- */
+
+    .header {
+        background: linear-gradient(
+            to right,
+            #f3e9e3 100px,
+            #e7a6b3
+        );
+    }
+
+    .header-inner {
+        width: 95%;
+        height: 70px;
+    }
+
+    .logo img {
+        width: 250px;
+    }
+
+
+
+
+    /* -----------------------------------------
+       ヒーロー
+    ----------------------------------------- */
+
+    .top-hero {
+        height: max(40vh, 320px);
+    }
+
+    .hero {
+        height: max(15vh, 180px);
+    }
+    .top-hero-overlay {
+        top: 3vw;
+        left: 3vw;
+    }
+
+    .top-hero-overlay h1 {
+        font-size: clamp(40px, 10vw, 100px);
+    }
+
+    .hero-overlay h1 {
+        font-size: clamp(35px, 8vw, 90px);
+    }
+
+    .top-hero-overlay p {
+        max-width: 260px;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .hero-overlay p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+
+    /* -----------------------------------------
+       協賛
+    ----------------------------------------- */
+
+    .sponsors p {
+        font-size: 13px;
+    }
+
+    .sponsors img {
+        width: max(20vw, 100px);
+    }
+
+
+    /* -----------------------------------------
+       ホームセクション
+    ----------------------------------------- */
+
+    .home-section {
+        width: calc(100% - 12px);
+
+        margin: 20px auto;
+        padding: 10px;
+    }
+
+    .home-section h2 {
+        margin: 10px 20px;
+
+        font-size: 6vw;
+    }
+
+    .home-section p {
+        margin: 10px 20px;
+
+        font-size: 3vw;
+    }
+
+
+    /* -----------------------------------------
+       パネル一覧
+    ----------------------------------------- */
+
+    .panels {
+        width: calc(100% - 16px);
+
+        margin: 10px auto;
+        padding: 0;
+
+        gap: 12px;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+
+    .panel {
+        height: 150px;
+
+        margin: 0;
+        padding: 10px;
+    }
+
+
+    /* -----------------------------------------
+       パネルコンテンツ
+    ----------------------------------------- */
+
+    .panel-content {
+        top: 50%;
+        left: 50%;
+
+        margin: 0;
+
+        transform: translate(-50%, -50%);
+    }
+
+    .panel h2 {
+        font-size: max(18px, 4vw);
+    }
+
+    .panel p {
+        font-size: min(2.7vw, 12px);
+    }
+}
+
+
+/* =========================================================
+   スマートフォン
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .footer {
+        margin-top: 50px;
+        padding: 35px 24px 16px;
+    }
+
+    .footer-inner {
+        width: 100%;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 30px;
+    }
+
+
+    /* -----------------------------------------
+       ロゴ
+    ----------------------------------------- */
+
+    .footer-logo img {
+        width: 240px;
+    }
+
+
+    /* -----------------------------------------
+       メール
+    ----------------------------------------- */
+
+    .footer-mail {
+        margin-top: 8px;
+
+        font-size: 13px;
+    }
+
+
+    /* -----------------------------------------
+       SNS
+    ----------------------------------------- */
+
+    .footer-sns-links {
+        margin-top: 20px;
+
+        gap: 14px;
+    }
+
+    .footer-sns-links a {
+        height: 30px;
+    }
+
+
+    /* -----------------------------------------
+       サイトリンク
+    ----------------------------------------- */
+
+    .footer-links {
+        align-self: flex-start;
+
+        flex-direction: row;
+        flex-wrap: wrap;
+
+        gap: 10px 24px;
+    }
+
+    .footer-links a {
+        font-size: 13px;
+    }
+
+
+    /* -----------------------------------------
+       コピーライト
+    ----------------------------------------- */
+
+    .footer-bottom {
+        width: 100%;
+
+        margin-top: 30px;
+        padding-top: 12px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+}
+
+
+/* =========================================================
+   小さいスマートフォン
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .logo img {
+        width: 200px;
+    }
+
+    .panels {
+        width: calc(100% - 10px);
+    }
+}

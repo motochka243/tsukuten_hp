@@ -1,0 +1,106 @@
+.sponsors {
+    position: absolute;
+    z-index: 2;
+
+    right: 3%;
+    bottom: 7%;
+
+    padding: 3px;
+
+    background: linear-gradient(
+        to right,
+        #fff9f4e0,
+        #fff1f1e0
+    );
+}
+
+.sponsors p {
+    margin: 6px 12px 0;
+
+    color: #555;
+
+    font-size: 16px;
+    text-align: left;
+}
+
+.sponsor-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sponsors img {
+    width: min(20vw, 200px);
+    height: auto;
+
+    margin: 7px;
+    padding: 8px;
+
+    background: #fff;
+}
+
+
+/* =========================================================
+   ホームセクション
+========================================================= */
+
+.home-section {
+    width: calc(100% - 36px);
+
+    margin: 32px auto 16px;
+    padding: min(32px, 1vw);
+    background: #ffffffaa;
+}
+
+.home-section h2 {
+    margin: 16px 64px;
+
+    color: #132666;
+
+    font-size: 40px;
+    font-weight: 600;
+    text-align: left;
+    letter-spacing: -0.02em;
+}
+
+.home-section p {
+    margin: 0 64px 32px;
+
+    color: #555;
+
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   パネル一覧
+========================================================= */
+
+.panels {
+    width: min(1300px, calc(100% - 24px));
+
+    margin: 32px auto;
+    padding: 0 10px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.panel-container {
+    width: min(1300px, calc(100% - 24px));
+
+    margin: 16px auto;
+    padding: 0 10px;
+
+    display: grid;
+
+    gap: 18px;
+}
+
+
+/* =========================================================
+   パネル本体
+========================================================= */
+

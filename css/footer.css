@@ -1,0 +1,158 @@
+   フッター
+========================================================= */
+
+.footer {
+    margin-top: 80px;
+    padding: 50px 6vw 20px;
+
+    background: #db6384;
+    color: #fff;
+}
+
+.footer-inner {
+    width: min(1200px, 100%);
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 60px;
+}
+
+
+/* =========================================================
+   左側
+========================================================= */
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* ロゴ */
+
+.footer-logo {
+    display: block;
+}
+
+.footer-logo img {
+    display: block;
+
+    width: 300px;
+    height: auto;
+}
+
+
+/* メール */
+
+.footer-mail {
+    margin-top: 10px;
+
+    color: #fff;
+
+    font-size: 14px;
+}
+
+.footer-mail a {
+    color: #fff;
+}
+
+/* =========================================================
+   SNS
+========================================================= */
+
+
+
+.footer-sns-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 25px 0 0;
+}
+
+.footer-sns-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 32px;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.footer-sns-links img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+
+/* =========================================================
+   サイトリンク
+========================================================= */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+    align-self: flex-end;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+
+/* =========================================================
+   コピーライト
+========================================================= */
+
+.footer-bottom {
+    width: min(1200px, 100%);
+
+    margin: 30px auto 0;
+    padding-top: 15px;
+
+    border-top: 1px solid #ffffff;
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 12px;
+}
+
+
+/* スマホナビ */
+
+.mobile-nav {
+    display: none;
+}
+
+
+
+
+/* =========================================================
+   タブレット
+========================================================= */

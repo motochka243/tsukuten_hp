@@ -1,0 +1,44 @@
+/* =========================================================
+   共通設定
+========================================================= */
+:root {
+    color-scheme: light;
+}
+
+html,
+body,
+button,
+input,
+textarea,
+select {
+    font-family:
+        "游明朝",
+        "Noto Sans JP",
+        sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-weight: 500;
+    margin: 0;
+    background: linear-gradient(to bottom, #152837 60%, #657798);
+}
+
+a {
+    color: #132666;
+}
+
+a:visited {
+    color: #132666;
+}
+
+.sp-br {
+    display: none;
+}
+
+
