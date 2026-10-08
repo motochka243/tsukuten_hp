@@ -7,7 +7,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-
     <title>筑波大学 新歓委公式HP2027 | 筑波大学新入生歓迎委員会</title>
 
     <link rel="stylesheet" href="style.css">
@@ -15,49 +14,7 @@
 
 <body>
 
-    <!-- ヘッダー -->
-    <header class="header">
-        <div class="header-inner">
-
-            <!-- ロゴ -->
-            <a href="/" class="logo">
-                <img src="images/logo/shinkancomm_logo_full.svg" alt="新入生歓迎委員会">
-            </a>
-
-            <!-- PC用メニュー -->
-            <nav class="nav">
-                <a href="entrance-ceremony/">入学式当日</a>
-                <a href="shinkan-fes/">新歓祭</a>
-                <a href="shinkan-term/">新歓期間</a>
-                <a href="contents/">コンテンツ</a>
-                <a href="committee/">新歓委</a>
-                <a href="contact/">お問い合わせ</a>
-            </nav>
-
-            <!-- スマホ用ハンバーガー -->
-            <button
-                class="hamburger"
-                type="button"
-                aria-label="メニューを開く"
-                aria-expanded="false"
-            >
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-        </div>
-
-        <!-- スマホ用メニュー -->
-        <nav class="mobile-nav">
-            <a href="entrance-ceremony/">入学式当日</a>
-            <a href="shinkan-fes/">新歓祭</a>
-            <a href="shinkan-term/">新歓期間</a>
-            <a href="contents/">コンテンツ</a>
-            <a href="committee/">新歓委</a>
-            <a href="contact/">お問い合わせ</a>
-        </nav>
-    </header>
+    <div data-component="header"></div>
 
 
     <main>
@@ -69,8 +26,7 @@
             <div class="top-hero-overlay">
                 <h1>
                     筑波大学<br>
-                    新歓委公式HP<br>
-                    2027
+                    天文研究会
                 </h1>
                 <p>筑波大学の新入生に向けた<span class="sp-br"><br></span>総合情報ポータル</p>
             </div>
@@ -161,83 +117,7 @@
     </main>
 
 
-    <footer class="footer">
+    <div data-component="footer"></div>
 
-        <div class="footer-inner">
-    
-            <!-- 左側 -->
-            <div class="footer-left">
-    
-                <a href="../index.html" class="footer-logo">
-                    <img src="images/logo/shinkancomm_logo_full_white.svg"
-                         alt="筑波大学新入生歓迎委員会">
-                </a>
-                
-                <p class="footer-mail"> Email: <a href="mailto:shinkan@stb.tsukuba.ac.jp">shinkan@stb.tsukuba.ac.jp</a></p>
-                
-    
-                <!-- SNS -->
-                <div class="footer-sns">
-    
-                    <div class="footer-sns-links">
-    
-                        <a href="https://x.com/tsukuba_shinkan" target="_blank" rel="noopener noreferrer">
-                            <img src="images/sns/X.svg" alt="X">
-                        </a>
-    
-                        <a href="https://www.instagram.com/tsukuba_shinkan/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/sns/Instagram.svg" alt="Instagram">
-                        </a>
-    
-                        <a href="https://note.com/tsukuba_shinkan" target="_blank" rel="noopener noreferrer">
-                            <img src="images/sns/note.svg" alt="note">
-                        </a>
-    
-                        <a href="https://line.me/ti/g2/..." target="_blank" rel="noopener noreferrer">
-                            <img src="images/sns/Line.svg" alt="LINE">
-                        </a>
-    
-                    </div>
-                </div>
-            </div>
-    
-            <!-- 右側 -->
-            <nav class="footer-links">
-                <a href="sitemap.html">サイトマップ</a>
-                <a href="privacy-policy.html">プライバシーポリシー</a>
-            </nav>
-    
-        </div>
-    
-    
-        <div class="footer-bottom">
-            <p>&copy; 2026 筑波大学 新入生歓迎委員会</p>
-        </div>
-    
-    </footer>
-
-
-    <!-- JavaScript -->
-    <script>
-        const hamburger = document.querySelector(".hamburger");
-        const mobileNav = document.querySelector(".mobile-nav");
-
-        hamburger.addEventListener("click", () => {
-            const isOpen = hamburger.classList.toggle("active");
-
-            mobileNav.classList.toggle("active");
-
-            hamburger.setAttribute(
-                "aria-expanded",
-                isOpen
-            );
-
-            hamburger.setAttribute(
-                "aria-label",
-                isOpen ? "メニューを閉じる" : "メニューを開く"
-            );
-        });
-    </script>
+    <script src="common.js"></script>
 </body>
-
-</html>
