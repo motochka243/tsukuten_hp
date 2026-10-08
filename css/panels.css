@@ -12,7 +12,9 @@
     color: #fff;
     text-decoration: none;
 
-    border: 6px solid var(--panel-border-color);
+    border-right: 6px solid var(--panel-border-color);
+    border-bottom: 6px solid var(--panel-border-color);
+
 
     overflow: hidden;
 
@@ -111,53 +113,13 @@
 
 
 /* =========================================================
-   パネルカラー
-========================================================= */
-
-.panel-default {
-    --panel-bg-color: #f3e9e3;
-    --panel-border-color: #ffffff;
-}
-
-.panel-yellow {
-    --panel-bg-color: hsl(60, 100%, 95%);
-    --panel-border-color: hsl(60, 100%, 92%);
-}
-
-.panel-blue {
-    --panel-bg-color: hsl(202, 100%, 95%);
-    --panel-border-color: hsl(202, 100%, 92%);
-}
-
-.panel-green {
-    --panel-bg-color: hsl(94, 100%, 95%);
-    --panel-border-color: hsl(94, 100%, 92%);
-}
-
-.panel-gray {
-    --panel-bg-color: hsl(0, 0%, 95%);
-    --panel-border-color: hsl(0, 0%, 91%);
-}
-
-.panel-purple {
-    --panel-bg-color: hsl(249, 100%, 95%);
-    --panel-border-color: hwb(249 84% 0%);
-}
-
-.panel-red {
-    --panel-bg-color: hsl(358, 100%, 95%);
-    --panel-border-color: hsl(358, 100%, 92%);
-}
-
-
-/* =========================================================
    パネル ホバー
 ========================================================= */
 
 .panel:hover {
     transform: scale(1.02);
 
-    border-color: #132666;
+    border-color: #ff0000;
 
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0);
 }

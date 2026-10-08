@@ -9,17 +9,18 @@
 
     background: linear-gradient(
         to right,
-        rgba(243, 243, 243, 0.667) 400px,
-        rgba(234, 234, 234, 0.667) 80%
+        rgba(14, 34, 53) 400px,
+        rgba(12, 33, 54) 80%
     );
 
     backdrop-filter: blur(5px);
     -webkit-backdrop-filter: blur(5px);
+
 }
 
 .header-inner {
     width: calc(100% - 50px);
-    height: 85px;
+    height: 60px;
     margin: 0 auto;
 
     display: flex;
@@ -59,12 +60,10 @@
 .nav a {
     position: relative;
 
-    color: #fff;
+    color: #ffffff;
     text-decoration: none;
 
-    font-size: 18px;
-    font-weight: 600;
-    letter-spacing: 0.05em;
+    font-size: 17px;
 
     transition: color 0.2s ease;
 }
@@ -79,22 +78,17 @@
     width: 0;
     height: 1px;
 
-    background: #111;
+    background: #ff0000;
 
     transition: width 0.25s ease;
 }
 
 .nav a:hover {
-    color: #000;
+    color: #ff0000;
 }
 
 .nav a:hover::after {
     width: 100%;
 }
-
-
-/* =========================================================
-   ヒーロー
-========================================================= */
 
 

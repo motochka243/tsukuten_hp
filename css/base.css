@@ -12,9 +12,8 @@ input,
 textarea,
 select {
     font-family:
-        "游明朝",
         "Noto Sans JP",
-        sans-serif;
+        sans-serif,
 }
 
 *,
@@ -26,15 +25,20 @@ select {
 body {
     font-weight: 500;
     margin: 0;
-    background: linear-gradient(to bottom, #152837 60%, #657798);
+    background: linear-gradient(
+        to bottom,
+        rgb(0, 0, 0),
+        rgb(26, 36, 51)
+    );
+
 }
 
 a {
-    color: #132666;
+    color: #000;
 }
 
 a:visited {
-    color: #132666;
+    color: #000;
 }
 
 .sp-br {

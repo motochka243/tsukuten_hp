@@ -2,7 +2,7 @@
     position: relative;
 
     width: 100%;
-    height: min(50vw, 500px);
+    height: min(50vw, 600px);
 
     margin: 0;
     padding: 0;
@@ -10,13 +10,18 @@
     overflow: hidden;
 
     background: #ddd;
+}
+
+.top-hero-slides {
+    position: absolute;
+    inset: 0;
 }
 
 .hero {
     position: relative;
 
     width: 100%;
-    height: min(25vw, 400px);
+    height: min(30vw, 400px);
 
     margin: 0;
     padding: 0;
@@ -26,7 +31,7 @@
     background: #ddd;
 }
 
-.top-hero img,
+.top-hero .hero-slide,
 .hero img {
     display: block;
 
@@ -34,8 +39,19 @@
     height: 100%;
 
     object-fit: cover;
+}
 
-    transition: transform 0.8s ease;
+.top-hero .hero-slide {
+    position: absolute;
+    inset: 0;
+
+    opacity: 0;
+    transition: opacity 1.6s ease-in-out;
+}
+
+.top-hero .hero-slide.is-active {
+    opacity: 1;
+    animation: hero-image-zoom-out 6s ease-out both;
 }
 
 
@@ -50,6 +66,8 @@
     left: 3vw;
 
     color: #fff;
+
+    animation: hero-text-in 1.2s 0.2s both ease-out;
 }
 
 .hero-overlay {
@@ -69,10 +87,11 @@
 
 .top-hero-overlay h1 {
     margin: 0 0 12px;
-
+    font-family: "游ゴシック";
     font-size: clamp(48px, 8vw, 100px);
     line-height: 0.95;
     letter-spacing: -0.04em;
+    color: #fff;
 }
 
 .hero-overlay h1 {
@@ -85,12 +104,47 @@
 
 .top-hero-overlay p,
 .hero-overlay p {
+    font-family: "游明朝";
+
     margin: 0;
     font-size: 18px;
+}
+
+@keyframes hero-text-in {
+    from {
+        filter: blur(20px);
+        opacity: 0;
+    }
+
+    to {
+        filter: blur(0);
+        opacity: 1;
+    }
+}
+
+@keyframes hero-image-zoom-out {
+    from {
+        transform: scale(1.08);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .top-hero .hero-slide {
+        transition: none;
+        animation: none;
+        transform: none;
+    }
+
+    .top-hero-overlay {
+        animation: none;
+    }
 }
 
 
 /* =========================================================
    協賛
 ========================================================= */
-

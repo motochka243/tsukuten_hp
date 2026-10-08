@@ -38,12 +38,39 @@ function setupHamburger() {
     hamburger.addEventListener("click", () => {
         const isOpen = hamburger.classList.toggle("active");
         mobileNav.classList.toggle("active");
+        mobileNav.style.height = isOpen ? `${mobileNav.scrollHeight}px` : "0px";
         hamburger.setAttribute("aria-expanded", isOpen);
         hamburger.setAttribute(
             "aria-label",
             isOpen ? "メニューを閉じる" : "メニューを開く"
         );
     });
+}
+
+function setupHomeHero() {
+    const hero = document.querySelector(".top-hero");
+    if (!hero) {
+        return;
+    }
+
+    const slides = [...hero.querySelectorAll(".hero-slide")];
+    if (slides.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+    }
+
+    let activeIndex = slides.findIndex((slide) =>
+        slide.classList.contains("is-active")
+    );
+    if (activeIndex < 0) {
+        activeIndex = 0;
+        slides[activeIndex].classList.add("is-active");
+    }
+
+    window.setInterval(() => {
+        slides[activeIndex].classList.remove("is-active");
+        activeIndex = (activeIndex + 1) % slides.length;
+        slides[activeIndex].classList.add("is-active");
+    }, 6000);
 }
 
 async function initializeCommonLayout() {
@@ -53,6 +80,7 @@ async function initializeCommonLayout() {
     ]);
     resolveComponentPaths();
     setupHamburger();
+    setupHomeHero();
 }
 
 initializeCommonLayout().catch((error) => {

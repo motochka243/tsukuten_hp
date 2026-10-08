@@ -1,11 +1,11 @@
-   フッター
+/*   フッター
 ========================================================= */
 
 .footer {
     margin-top: 80px;
     padding: 50px 6vw 20px;
 
-    background: #db6384;
+    background: #283c45;
     color: #fff;
 }
 
