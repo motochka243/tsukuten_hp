@@ -1,0 +1,1235 @@
+/* =========================================================
+   共通設定
+========================================================= */
+:root {
+    color-scheme: light;
+}
+
+html,
+body,
+button,
+input,
+textarea,
+select {
+    font-family:
+        "メイリオ",
+        Meiryo,
+        "Noto Sans JP",
+        sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-weight: 500;
+    margin: 0;
+    background: linear-gradient(to right, #fff2ec, #fff3f3);
+}
+
+a {
+    color: #d74d74;
+}
+
+a:visited {
+    color: #d74d74;
+}
+
+.sp-br {
+    display: none;
+}
+
+
+/* =========================================================
+   コンテンツ
+========================================================= */
+
+.content-section {
+    width: min(90vw, 1000px);
+    margin: 10px auto;
+    padding: 16px;
+    
+    background: #ffffffaa;
+    border-radius: 14px;
+}
+
+.content-section h2 {
+    margin: 16px 32px;
+    
+    text-align: left;
+
+    color: #d74d74;
+
+    font-size: 35px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.content-section h3 {
+    margin: 16px 32px;
+
+    text-align: left;
+
+    color: #d74d74;
+
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.content-section p {
+    margin: 16px 32px;
+
+    text-align: left;
+
+    color: #555;
+
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+.img-large {
+    display: block;
+
+    width: 80%;
+    height: auto;
+
+    margin: 32px auto;
+    padding: 0;
+
+    border-radius: 14px;
+}
+
+.img-medium {
+    display: block;
+
+    width: 65%;
+    height: auto;
+
+    margin: 32px auto;
+    padding: 0;
+
+    border-radius: 14px;
+}
+
+.img-small {
+    display: block;
+
+    width: 45%;
+    height: auto;
+
+    margin: 32px auto;
+    padding: 0;
+
+    border-radius: 14px;
+}
+
+.img-extrasmall {
+    display: block;
+
+    width: 30%;
+    height: auto;
+
+    margin: 32px auto;
+    padding: 0;
+
+    border-radius: 14px;
+}
+
+.content-section ul {
+    margin: 32px 88px;
+    padding: 0;
+}
+
+.content-section li {
+    margin-bottom: 8px;
+}
+
+
+/* =========================================================
+   ヘッダー
+========================================================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: linear-gradient(
+        to right,
+        #f3e9e3 400px,
+        #db6384 80%
+    );
+}
+
+.header-inner {
+    width: calc(100% - 50px);
+    height: 85px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* ロゴ */
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    color: #111;
+    text-decoration: none;
+}
+
+.logo img {
+    display: block;
+
+    width: 400px;
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* ナビゲーション */
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav a {
+    position: relative;
+
+    color: #fff;
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+
+    transition: color 0.2s ease;
+}
+
+.nav a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+
+    width: 0;
+    height: 1px;
+
+    background: #111;
+
+    transition: width 0.25s ease;
+}
+
+.nav a:hover {
+    color: #000;
+}
+
+.nav a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================================================
+   ヒーロー
+========================================================= */
+
+
+.top-hero {
+    position: relative;
+
+    width: 100%;
+    height: min(50vw, 500px);
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    background: #ddd;
+}
+
+.hero {
+    position: relative;
+
+    width: 100%;
+    height: min(25vw, 400px);
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    background: #ddd;
+}
+
+.top-hero img,
+.hero img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.8s ease;
+}
+
+
+/* ヒーロー画像の白いオーバーレイ */
+.top-hero::after,
+.hero::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: #fff;
+    opacity: 0.8;
+
+    pointer-events: none;
+}
+
+
+/* ヒーロー文字 */
+.top-hero-overlay {
+    position: absolute;
+    z-index: 2;
+
+    top: 5vw;
+    left: 3vw;
+
+    color: #d74d74;
+}
+
+.hero-overlay {
+    position: absolute;
+    z-index: 2;
+
+    width: 100%;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+
+    color: #d74d74;
+}
+
+
+.top-hero-overlay h1 {
+    margin: 0 0 12px;
+
+    font-size: clamp(48px, 8vw, 100px);
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+}
+
+.hero-overlay h1 {
+    margin: 0 0 12px;
+
+    font-size: clamp(40px, 7vw, 80px);
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+}
+
+.top-hero-overlay p,
+.hero-overlay p {
+    margin: 0;
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   協賛
+========================================================= */
+
+.sponsors {
+    position: absolute;
+    z-index: 2;
+
+    right: 3%;
+    bottom: 7%;
+
+    padding: 3px;
+
+    background: linear-gradient(
+        to right,
+        #fff9f4e0,
+        #fff1f1e0
+    );
+
+
+    border-radius: 14px;
+}
+
+.sponsors p {
+    margin: 6px 12px 0;
+
+    color: #555;
+
+    font-size: 16px;
+    text-align: left;
+}
+
+.sponsor-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sponsors img {
+    width: min(20vw, 200px);
+    height: auto;
+
+    margin: 7px;
+    padding: 8px;
+
+    background: #fff;
+}
+
+
+/* =========================================================
+   ホームセクション
+========================================================= */
+
+.home-section {
+    width: calc(100% - 36px);
+
+    margin: 32px auto 16px;
+    padding: min(32px, 1vw);
+    background: #ffffffaa;
+    border-radius: 14px;
+}
+
+.home-section h2 {
+    margin: 16px 64px;
+
+    color: #d74d74;
+
+    font-size: 40px;
+    font-weight: 600;
+    text-align: left;
+    letter-spacing: -0.02em;
+}
+
+.home-section p {
+    margin: 0 64px 32px;
+
+    color: #555;
+
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   パネル一覧
+========================================================= */
+
+.panels {
+    width: min(1300px, calc(100% - 24px));
+
+    margin: 32px auto;
+    padding: 0 10px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.panel-container {
+    width: min(1300px, calc(100% - 24px));
+
+    margin: 16px auto;
+    padding: 0 10px;
+
+    display: grid;
+
+    gap: 18px;
+}
+
+
+/* =========================================================
+   パネル本体
+========================================================= */
+
+.panel {
+    position: relative;
+
+    height: 12vw;
+
+    margin: 0vw;
+    padding: 15px;
+
+    display: flex;
+    align-items: flex-end;
+
+    color: #fff;
+    text-decoration: none;
+
+    border: 6px solid var(--panel-border-color);
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+
+/* =========================================================
+   パネル背景画像
+========================================================= */
+
+.panel-bg {
+    position: absolute;
+    inset: 0;
+
+    z-index: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* =========================================================
+   パネル画像の色オーバーレイ
+========================================================= */
+
+.panel::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    background: var(--panel-bg-color);
+    background: #fff;
+    opacity: 0.2;
+
+    pointer-events: none;
+
+    transition: background 0.3s ease;
+}
+
+
+/* =========================================================
+   パネル内コンテンツ
+========================================================= */
+
+.panel-content {
+    position: absolute;
+    z-index: 2;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 110%;
+    height: 65%;
+
+    padding: 4vw;
+    background: linear-gradient(135deg, hsla(343, 85%, 78%, 0.901) 0%, hsla(343, 72%, 61%, 0.901) 100%);
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.panel h2 {
+    margin: 0;
+
+    color: #fff;
+
+    font-size: 1.8vw;
+}
+
+.panel h3{
+    font-size: 20px;
+    color: #fff;
+}
+
+.panel p {
+    margin: 0;
+    color: #fff;
+
+    font-size: max(13px, 1.1vw);
+}
+
+
+/* =========================================================
+   パネルカラー
+========================================================= */
+
+.panel-default {
+    --panel-bg-color: #f3e9e3;
+    --panel-border-color: #ffffff;
+}
+
+.panel-yellow {
+    --panel-bg-color: hsl(60, 100%, 95%);
+    --panel-border-color: hsl(60, 100%, 92%);
+}
+
+.panel-blue {
+    --panel-bg-color: hsl(202, 100%, 95%);
+    --panel-border-color: hsl(202, 100%, 92%);
+}
+
+.panel-green {
+    --panel-bg-color: hsl(94, 100%, 95%);
+    --panel-border-color: hsl(94, 100%, 92%);
+}
+
+.panel-gray {
+    --panel-bg-color: hsl(0, 0%, 95%);
+    --panel-border-color: hsl(0, 0%, 91%);
+}
+
+.panel-purple {
+    --panel-bg-color: hsl(249, 100%, 95%);
+    --panel-border-color: hwb(249 84% 0%);
+}
+
+.panel-red {
+    --panel-bg-color: hsl(358, 100%, 95%);
+    --panel-border-color: hsl(358, 100%, 92%);
+}
+
+
+/* =========================================================
+   パネル ホバー
+========================================================= */
+
+.panel:hover {
+    transform: scale(1.02);
+
+    border-color: #d74d74;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0);
+}
+
+.panel:hover .panel-bg {
+    transform: scale(1.05);
+}
+
+.panel:hover::after {
+    background: transparent;
+}
+
+
+/* =========================================================
+   ハンバーガーメニュー
+========================================================= */
+
+.hamburger {
+    display: none;
+
+    width: 46px;
+    height: 46px;
+
+    margin: 0;
+    padding: 10px;
+
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 6px;
+
+    border: 0;
+    background: transparent;
+
+    cursor: pointer;
+}
+
+.hamburger span {
+    display: block;
+
+    width: 100%;
+    height: 2px;
+
+    background: #555;
+
+    transition:
+        transform 0.25s ease,
+        opacity 0.25s ease;
+}
+
+/* =========================================================
+   ハンバーガー → ×
+========================================================= */
+
+.hamburger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+
+/* =========================================================
+   フッター
+========================================================= */
+
+.footer {
+    margin-top: 80px;
+    padding: 50px 6vw 20px;
+
+    background: #db6384;
+    color: #fff;
+}
+
+.footer-inner {
+    width: min(1200px, 100%);
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 60px;
+}
+
+
+/* =========================================================
+   左側
+========================================================= */
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* ロゴ */
+
+.footer-logo {
+    display: block;
+}
+
+.footer-logo img {
+    display: block;
+
+    width: 300px;
+    height: auto;
+}
+
+
+/* メール */
+
+.footer-mail {
+    margin-top: 10px;
+
+    color: #fff;
+
+    font-size: 14px;
+}
+
+.footer-mail a {
+    color: #fff;
+}
+
+/* =========================================================
+   SNS
+========================================================= */
+
+
+
+.footer-sns-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 25px 0 0;
+}
+
+.footer-sns-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 32px;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.footer-sns-links img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+
+/* =========================================================
+   サイトリンク
+========================================================= */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+    align-self: flex-end;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+
+/* =========================================================
+   コピーライト
+========================================================= */
+
+.footer-bottom {
+    width: min(1200px, 100%);
+
+    margin: 30px auto 0;
+    padding-top: 15px;
+
+    border-top: 1px solid #ffffff;
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 12px;
+}
+
+
+/* スマホナビ */
+
+.mobile-nav {
+    display: none;
+}
+
+
+
+
+/* =========================================================
+   タブレット
+========================================================= */
+
+@media (max-width: 1200px) {
+
+    .header {
+        background: linear-gradient(
+            to right,
+            #f3e9e3 410px,
+            #df7a94
+        );
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+
+    .panel {
+        height: min(160px, 35vw);
+    }
+
+    .panel h2 {
+        font-size: 21px;
+    }
+}
+
+
+
+
+/* -----------------------------------------
+スマホナビ
+----------------------------------------- */
+
+.mobile-nav {
+ display: flex;
+ flex-direction: column;
+
+ max-height: 0;
+
+ overflow: hidden;
+
+ background: linear-gradient(to right, #f3e9e3 20%, #e7a6b3);
+
+ transition: max-height 0.5s ease;
+}
+
+.mobile-nav a {
+ display: block;
+
+ padding: 17px 32px;
+
+ color: #d74d74;
+ text-decoration: none;
+
+ font-size: 15px;
+ font-weight: 600;
+
+ border-top: 1px solid #ffffff;
+}
+
+.mobile-nav a:active {
+ background: rgba(0, 0, 0, 0.05);
+}
+
+.mobile-nav.active {
+ max-height: 600px;
+}
+
+
+
+/* =========================================================
+   スマートフォン
+========================================================= */
+
+@media (max-width: 700px) {
+
+    /* -----------------------------------------
+       共通
+    ----------------------------------------- */
+
+    .sp-br {
+        display: inline;
+    }
+
+
+    /* -----------------------------------------
+       コンテンツ
+    ----------------------------------------- */
+
+    .content-section {
+        margin: 10px auto;
+        padding: 16px 0;
+    }
+
+
+    .content-section h2 {
+        margin: 16px 32px;
+
+        font-size: 5vw;
+    }
+
+    .content-section h3 {
+        margin: 16px 32px;
+
+        font-size: 3.5vw;
+    }
+
+    .content-section p {
+        margin: 16px 32px;
+
+        font-size: min(3vw, 16px);
+    }
+
+    .content-section ul {
+        margin: 16px 48px;
+    }
+
+    .content-section li {
+        font-size: min(3vw, 16px);
+    }
+
+
+    /* -----------------------------------------
+       ヘッダー
+    ----------------------------------------- */
+
+    .header {
+        background: linear-gradient(
+            to right,
+            #f3e9e3 100px,
+            #e7a6b3
+        );
+    }
+
+    .header-inner {
+        width: 95%;
+        height: 70px;
+    }
+
+    .logo img {
+        width: 250px;
+    }
+
+
+
+
+    /* -----------------------------------------
+       ヒーロー
+    ----------------------------------------- */
+
+    .top-hero {
+        height: max(40vh, 320px);
+    }
+
+    .hero {
+        height: max(15vh, 180px);
+    }
+    .top-hero-overlay {
+        top: 3vw;
+        left: 3vw;
+    }
+
+    .top-hero-overlay h1 {
+        font-size: clamp(40px, 10vw, 100px);
+    }
+
+    .hero-overlay h1 {
+        font-size: clamp(35px, 8vw, 90px);
+    }
+
+    .top-hero-overlay p {
+        max-width: 260px;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .hero-overlay p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+
+    /* -----------------------------------------
+       協賛
+    ----------------------------------------- */
+
+    .sponsors p {
+        font-size: 13px;
+    }
+
+    .sponsors img {
+        width: max(20vw, 100px);
+    }
+
+
+    /* -----------------------------------------
+       ホームセクション
+    ----------------------------------------- */
+
+    .home-section {
+        width: calc(100% - 12px);
+
+        margin: 20px auto;
+        padding: 10px;
+    }
+
+    .home-section h2 {
+        margin: 10px 20px;
+
+        font-size: 6vw;
+    }
+
+    .home-section p {
+        margin: 10px 20px;
+
+        font-size: 3vw;
+    }
+
+
+    /* -----------------------------------------
+       パネル一覧
+    ----------------------------------------- */
+
+    .panels {
+        width: calc(100% - 16px);
+
+        margin: 10px auto;
+        padding: 0;
+
+        gap: 12px;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+
+    .panel {
+        height: 150px;
+
+        margin: 0;
+        padding: 10px;
+    }
+
+
+    /* -----------------------------------------
+       パネルコンテンツ
+    ----------------------------------------- */
+
+    .panel-content {
+        top: 50%;
+        left: 50%;
+
+
+
+        margin: 0;
+
+        transform: translate(-50%, -50%);
+        border-radius: 7px;
+    }
+
+    .panel h2 {
+        font-size: max(18px, 4vw);
+    }
+
+    .panel p {
+        font-size: min(2.7vw, 12px);
+    }
+}
+
+
+/* =========================================================
+   スマートフォン
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .footer {
+        margin-top: 50px;
+        padding: 35px 24px 16px;
+    }
+
+    .footer-inner {
+        width: 100%;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 30px;
+    }
+
+
+    /* -----------------------------------------
+       ロゴ
+    ----------------------------------------- */
+
+    .footer-logo img {
+        width: 240px;
+    }
+
+
+    /* -----------------------------------------
+       メール
+    ----------------------------------------- */
+
+    .footer-mail {
+        margin-top: 8px;
+
+        font-size: 13px;
+    }
+
+
+    /* -----------------------------------------
+       SNS
+    ----------------------------------------- */
+
+    .footer-sns-links {
+        margin-top: 20px;
+
+        gap: 14px;
+    }
+
+    .footer-sns-links a {
+        height: 30px;
+    }
+
+
+    /* -----------------------------------------
+       サイトリンク
+    ----------------------------------------- */
+
+    .footer-links {
+        align-self: flex-start;
+
+        flex-direction: row;
+        flex-wrap: wrap;
+
+        gap: 10px 24px;
+    }
+
+    .footer-links a {
+        font-size: 13px;
+    }
+
+
+    /* -----------------------------------------
+       コピーライト
+    ----------------------------------------- */
+
+    .footer-bottom {
+        width: 100%;
+
+        margin-top: 30px;
+        padding-top: 12px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+}
+
+
+/* =========================================================
+   小さいスマートフォン
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .logo img {
+        width: 200px;
+    }
+
+    .panels {
+        width: calc(100% - 10px);
+    }
+}
