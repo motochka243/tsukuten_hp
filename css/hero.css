@@ -62,11 +62,13 @@
     position: absolute;
     z-index: 2;
 
-    top: 5vw;
-    left: 3vw;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 
     color: #fff;
 
+    text-align: center;
     animation: hero-text-in 1.2s 0.2s both ease-out;
 }
 
@@ -87,16 +89,15 @@
 
 .top-hero-overlay h1 {
     margin: 0 0 12px;
-    font-family: "游ゴシック";
-    font-size: clamp(48px, 8vw, 100px);
+    font-size: clamp(30px, 5vw, 70px);
     line-height: 0.95;
-    letter-spacing: -0.04em;
     color: #fff;
+
+    white-space: nowrap;
 }
 
 .hero-overlay h1 {
     margin: 0 0 12px;
-
     font-size: clamp(40px, 7vw, 80px);
     line-height: 0.95;
     letter-spacing: -0.04em;
@@ -104,7 +105,6 @@
 
 .top-hero-overlay p,
 .hero-overlay p {
-    font-family: "游明朝";
 
     margin: 0;
     font-size: 18px;
