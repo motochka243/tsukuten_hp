@@ -74,29 +74,6 @@
         transform 0.3s ease;
 }
 
-
-/* =========================================================
-   パネル画像の色オーバーレイ
-========================================================= */
-
-.panel::after {
-    content: "";
-
-    position: absolute;
-    inset: 0;
-
-    z-index: 1;
-
-    background: var(--panel-bg-color);
-    pointer-events: none;
-
-    transition:
-        width 0.3s ease,
-        height 0.3s ease,
-        transform 0.3s ease;
-}
-
-
 /* =========================================================
    パネル内コンテンツ
 ========================================================= */
@@ -113,7 +90,7 @@
     height: 65%;
 
     padding: 4vw;
-    background: linear-gradient(135deg, hsla(230, 71%, 15%, 0.76) 0%, hsla(0, 0%, 0%, 0.743) 100%);
+    background: #000000d3;
 
     transition: transform 0.3s ease;
 

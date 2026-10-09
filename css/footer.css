@@ -43,6 +43,7 @@
 
     width: 300px;
     height: auto;
+    color: #fff;
 }
 
 
@@ -57,6 +58,10 @@
 }
 
 .footer-mail a {
+    color: #fff;
+}
+
+.footer-mail a:hover {
     color: #fff;
 }
 
