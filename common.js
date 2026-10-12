@@ -35,10 +35,29 @@ function setupHamburger() {
         return;
     }
 
+    let closeTimer;
+
     hamburger.addEventListener("click", () => {
-        const isOpen = hamburger.classList.toggle("active");
-        mobileNav.classList.toggle("active");
-        mobileNav.style.height = isOpen ? `${mobileNav.scrollHeight}px` : "0px";
+        const isOpen = !hamburger.classList.contains("active");
+        hamburger.classList.toggle("active", isOpen);
+
+        window.clearTimeout(closeTimer);
+
+        if (isOpen) {
+            mobileNav.classList.add("active");
+            mobileNav.classList.remove("is-closing");
+            mobileNav.style.height = `${mobileNav.scrollHeight}px`;
+        } else {
+            mobileNav.classList.add("is-closing");
+            closeTimer = window.setTimeout(() => {
+                mobileNav.style.height = "0px";
+                closeTimer = window.setTimeout(() => {
+                    mobileNav.classList.remove("active");
+                    mobileNav.classList.remove("is-closing");
+                }, 500);
+            });
+        }
+
         hamburger.setAttribute("aria-expanded", isOpen);
         hamburger.setAttribute(
             "aria-label",

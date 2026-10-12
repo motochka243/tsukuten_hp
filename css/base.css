@@ -50,15 +50,15 @@ body::before {
     inset: 0;
     z-index: -1;
     background: linear-gradient(
-        170deg,
-        rgb(1, 7, 15),
-        rgb(69, 77, 81)
+        175deg,
+        rgb(1, 7, 15) 70%,
+        rgb(59, 67, 71)
     );
     pointer-events: none;
   }
 
 a {
-    color: #000;
+    color: rgb(1, 7, 15);
 }
 
 a:visited {
