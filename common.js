@@ -54,7 +54,7 @@ function setupHamburger() {
                 closeTimer = window.setTimeout(() => {
                     mobileNav.classList.remove("active");
                     mobileNav.classList.remove("is-closing");
-                }, 500);
+                }, 600);
             });
         }
 
@@ -82,8 +82,10 @@ function setupHomeHero() {
     );
     if (activeIndex < 0) {
         activeIndex = 0;
-        slides[activeIndex].classList.add("is-active");
     }
+    slides.forEach((slide, index) => {
+        slide.classList.toggle("is-active", index === activeIndex);
+    });
 
     window.setInterval(() => {
         slides[activeIndex].classList.remove("is-active");

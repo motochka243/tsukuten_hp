@@ -1,4 +1,4 @@
-@media (max-width: 1200px) {
+@media (max-width: 1000px) {
 
 
 
@@ -11,13 +11,74 @@
     }
 
 
-    .panel {
-        height: min(160px, 35vw);
+    .home-section {
+        width: 90%;
+        margin: 20px auto;
     }
 
-    .panel h2 {
-        font-size: 21px;
+    .top-section {
+        margin: 32px auto 80px;
     }
+
+
+    .panel {
+        margin: 8px auto;
+        height: 60px;
+        width: min(480px, 75%);
+    }
+
+
+
+    .panels {
+        width: calc(100% - 16px);
+    
+        margin: 10px auto;
+        padding: 0;
+    
+        gap: 12px;
+    
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    
+    }
+
+    .panels-with-image > div:first-child {
+        display: contents;
+    }
+
+    .panels-with-image > div:first-child > .panel-container {
+        order: 3;
+    }
+
+    .panels-with-image > div:nth-child(2) {
+        order: 2;
+    }
+
+    .panels-with-image {
+        row-gap: 0;
+    }
+
+    .panels-with-image > div:first-child > p + p {
+        margin-top: 0;
+    }
+
+
+
+    .img-large {
+    
+        width: min(450px, 70%);
+    
+    }
+    
+    .img-medium {
+        width: min(400px, 60%);
+
+    }
+
+    .top-section p {
+        text-align: center;
+        
+    }
+
 }
 
 
@@ -116,27 +177,20 @@
     ----------------------------------------- */
 
     .content-section {
-        margin: 10px auto;
-        padding: 16px 0;
+        width: 100%;
+        margin: 16px auto 64px;
     }
-
 
     .content-section h2 {
-        margin: 16px 32px;
-
-        font-size: 5vw;
-    }
-
-    .content-section h3 {
-        margin: 16px 32px;
-
-        font-size: 3.5vw;
+        font-size: 20px;
+        margin: 8px 20px;
+        padding: 12px;
     }
 
     .content-section p {
-        margin: 16px 32px;
-
-        font-size: min(3vw, 16px);
+        margin: 10px 10px;
+        font-size: 14px;
+        padding: 0 16px;
     }
 
     .content-section ul {
@@ -213,79 +267,64 @@
     ----------------------------------------- */
 
     .home-section {
-        width: calc(100% - 12px);
+        width: 100%;
+        margin: 16px auto;
+    }
 
-        margin: 20px auto;
-        padding: 10px;
+    .top-section {
+        margin: 32px auto 60px;
+    }
+
+    .home-section h1 {
+        font-size: 28px;
+        padding: 12px;
+        width: 90%;
     }
 
     .home-section h2 {
-        margin: 10px 20px;
-
-        font-size: 6vw;
+        font-size: 20px;
+        margin: 8px 20px;
+        padding: 12px;
     }
 
     .home-section p {
-        margin: 10px 20px;
+        margin: 10px 10px;
+        font-size: 14px;
+        padding: 0 16px;
 
-        font-size: 3vw;
     }
+
 
 
     /* -----------------------------------------
        パネル一覧
     ----------------------------------------- */
 
-    .panels {
-        width: calc(100% - 16px);
-
-        margin: 10px auto;
-        padding: 0;
-
-        gap: 12px;
-
-        grid-template-columns: repeat(1, minmax(0, 1fr));
-
-    }
-
 
 
     .panel {
-        height: 150px;
-
-        margin: 0;
-        padding: 10px;
+        width: 80%;
+        height: 50px;
     }
 
+    .panel h3{
+        font-size: 16px;
+        color: #fff;
+    }
 
     /* -----------------------------------------
        パネルコンテンツ
     ----------------------------------------- */
 
     .panel-content {
-        top: 50%;
-        left: 50%;
+
 
         margin: 0;
 
-        transform: translate(-50%, -50%);
+        transform: translate(calc(-50% - 2px), calc(-50% - 4px));
     }
 
-    .panel h2 {
-        font-size: max(18px, 4vw);
-    }
 
-    .panel p {
-        font-size: min(2.7vw, 12px);
-    }
-}
-
-
-/* =========================================================
-   スマートフォン
-========================================================= */
-
-@media (max-width: 700px) {
 
     .footer {
         margin-top: 50px;
