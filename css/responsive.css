@@ -65,12 +65,12 @@
 
     .img-large {
     
-        width: min(450px, 70%);
+        width: min(450px, 80%);
     
     }
     
     .img-medium {
-        width: min(400px, 60%);
+        width: min(400px, 70%);
 
     }
 
@@ -303,7 +303,7 @@
 
 
     .panel {
-        width: 80%;
+        width: 85%;
         height: 50px;
     }
 
