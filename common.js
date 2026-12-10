@@ -66,32 +66,34 @@ function setupHamburger() {
     });
 }
 
-function setupHomeHero() {
-    const hero = document.querySelector(".top-hero");
-    if (!hero) {
+function setupHeroSlides() {
+    const heroes = document.querySelectorAll(".top-hero, .hero");
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         return;
     }
 
-    const slides = [...hero.querySelectorAll(".hero-slide")];
-    if (slides.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        return;
-    }
+    heroes.forEach((hero) => {
+        const slides = [...hero.querySelectorAll(".hero-slide")];
+        if (slides.length < 2) {
+            return;
+        }
 
-    let activeIndex = slides.findIndex((slide) =>
-        slide.classList.contains("is-active")
-    );
-    if (activeIndex < 0) {
-        activeIndex = 0;
-    }
-    slides.forEach((slide, index) => {
-        slide.classList.toggle("is-active", index === activeIndex);
+        let activeIndex = slides.findIndex((slide) =>
+            slide.classList.contains("is-active")
+        );
+        if (activeIndex < 0) {
+            activeIndex = 0;
+        }
+        slides.forEach((slide, index) => {
+            slide.classList.toggle("is-active", index === activeIndex);
+        });
+
+        window.setInterval(() => {
+            slides[activeIndex].classList.remove("is-active");
+            activeIndex = (activeIndex + 1) % slides.length;
+            slides[activeIndex].classList.add("is-active");
+        }, 6000);
     });
-
-    window.setInterval(() => {
-        slides[activeIndex].classList.remove("is-active");
-        activeIndex = (activeIndex + 1) % slides.length;
-        slides[activeIndex].classList.add("is-active");
-    }, 6000);
 }
 
 function setupScrollReveal() {
@@ -132,7 +134,7 @@ async function initializeCommonLayout() {
     ]);
     resolveComponentPaths();
     setupHamburger();
-    setupHomeHero();
+    setupHeroSlides();
     setupScrollReveal();
 }
 

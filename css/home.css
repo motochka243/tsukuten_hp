@@ -1,7 +1,7 @@
 
 
 /* =========================================================
-   ホームセクション
+   セクション
 ========================================================= */
 
 .content-background {
@@ -13,7 +13,8 @@
 
 }
 
-.home-section {
+.home-section,
+.section {
     width: 80%;
 
     margin: 32px auto 16px;
@@ -44,7 +45,8 @@
 }
 
 
-.home-section h1 {
+.home-section h1,
+.section h1 {
     margin: 32px auto;
     padding: 16px;
     color: #fff;
@@ -57,7 +59,8 @@
 
 }
 
-.home-section h2 {
+.home-section h2,
+.section h2 {
     margin: 8px 32px;
     padding: 16px;
     color: #fff;
@@ -69,7 +72,8 @@
 
 }
 
-.home-section h3.section-title {
+.home-section h3.section-title,
+.section h3.section-title {
     margin: 8px 32px;
     padding: 10px 16px;
     color: #fff;
@@ -82,7 +86,8 @@
 
 
 
-.home-section p {
+.home-section p,
+.section p {
     margin: 16px 32px;
     color: #fff;
     text-align: left;
@@ -107,6 +112,10 @@
     align-items: center;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
+}
+
+.section .panels {
+    align-items: start;
 }
 
 .panel-container {
