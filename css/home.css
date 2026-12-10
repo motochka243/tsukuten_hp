@@ -64,10 +64,20 @@
 
     font-size: 25px;
     text-align: left;
-    width: 50%;
 
     border-left: 10px solid rgb(243, 50, 50);
 
+}
+
+.home-section h3.section-title {
+    margin: 8px 32px;
+    padding: 10px 16px;
+    color: #fff;
+
+    font-size: 20px;
+    text-align: left;
+
+    border-left: 10px solid rgb(243, 50, 50);
 }
 
 
