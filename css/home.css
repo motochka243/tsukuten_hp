@@ -75,7 +75,7 @@
 .home-section h3.section-title,
 .section h3.section-title {
     margin: 8px 32px;
-    padding: 10px 16px;
+    padding: 4px 16px;
     color: #fff;
 
     font-size: 20px;
@@ -104,9 +104,9 @@
 ========================================================= */
 
 .panels {
-    width: min(1300px, calc(100% - 24px));
+    width: 100%;
 
-    margin: 0 auto;
+    margin: 0;
 
     display: grid;
     align-items: center;
@@ -118,11 +118,15 @@
     align-items: start;
 }
 
+.centered-image {
+    grid-column: 1 / -1;
+}
+
 .panel-container {
-    width: min(1300px, calc(100% - 24px));
+    width: 100%;
 
     margin: 16px auto;
-    padding: 0 10px;
+    padding: 0 32px;
 
     display: grid;
 

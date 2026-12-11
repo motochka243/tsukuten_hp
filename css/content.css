@@ -68,6 +68,10 @@
 
 }
 
+iframe.img-medium {
+    aspect-ratio: 4 / 3;
+}
+
 .img-small {
     display: block;
 
@@ -82,7 +86,7 @@
 .img-extrasmall {
     display: block;
 
-    width: 30%;
+    width: 36%;
     height: auto;
 
     margin: 32px auto;
