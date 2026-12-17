@@ -1,142 +1,132 @@
 [
     {
         "image": "images/amz.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "NGC6992(網状星雲)＠大竹",
+        "description": ""
     },
     {
         "image": "images/and-2.webp",
-        "title": "タイトル",
-        "description": "解説文"
-    },
-    {
-        "image": "images/antares.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "アンドロメダ銀河",
+        "description": ""
     },
     {
         "image": "images/bbt.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "こうもり星雲",
+        "description": ""
     },
     {
         "image": "images/cena.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "CenA",
+        "description": ""
     },
     {
         "image": "images/do.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "二重星団＠乗鞍",
+        "description": ""
     },
     {
         "image": "images/eta.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "エータカリーナ星雲",
+        "description": ""
     },
     {
         "image": "images/gy.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "御者座＠つくば",
+        "description": ""
     },
     {
         "image": "images/hrn.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "馬頭星雲",
+        "description": ""
     },
     {
         "image": "images/it.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "射手座＠大竹",
+        "description": ""
     },
     {
         "image": "images/m16m17.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "わし星雲(M16&M17)＠乗鞍",
+        "description": ""
     },
     {
         "image": "images/m51-2.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "子持ち銀河",
+        "description": ""
     },
     {
         "image": "images/m78.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "M78＠八方ヶ原",
+        "description": ""
     },
     {
         "image": "images/m81-1.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "M81(2024/11)",
+        "description": ""
     },
     {
         "image": "images/m81-old.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "M81＠大竹",
+        "description": ""
     },
     {
         "image": "images/mdz.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "大マゼラン雲",
+        "description": ""
     },
     {
         "image": "images/mhn.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "モンキーヘッド星雲",
+        "description": ""
     },
     {
         "image": "images/nan.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "北アメリカ星雲",
+        "description": ""
     },
     {
         "image": "images/ngc1893.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "NGC1893＠八方ヶ原",
+        "description": ""
     },
     {
         "image": "images/ngc2238.webp",
-        "title": "タイトル",
-        "description": "解説文"
-    },
-    {
-        "image": "images/ngc6357-6334-6mai-mod.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "NGC2238＠八方ヶ原",
+        "description": ""
     },
     {
         "image": "images/ngc869.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "NGC869＠安曇",
+        "description": ""
     },
     {
         "image": "images/omega.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "オメガ星団",
+        "description": ""
     },
     {
         "image": "images/orion.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "オリオン座＠大竹",
+        "description": ""
     },
     {
         "image": "images/rose202411.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "NGC2238(2024/11)",
+        "description": ""
     },
     {
         "image": "images/rsn.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "らせん星雲",
+        "description": ""
     },
     {
         "image": "images/sasori.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "M4(さそり座球状星団)＠大竹",
+        "description": ""
     },
     {
         "image": "images/sco.webp",
-        "title": "タイトル",
-        "description": "解説文"
+        "title": "さそり座＠大竹",
+        "description": ""
     }
 ]

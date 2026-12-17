@@ -48,9 +48,7 @@
     max-height: calc(100% - 32px);
     padding: 24px;
     overflow: auto;
-    border: 1px solid rgb(128, 148, 156);
     background: rgb(1, 7, 15);
-    color: #fff;
 }
 
 .picture-dialog::backdrop {
