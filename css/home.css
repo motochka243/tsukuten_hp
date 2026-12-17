@@ -15,7 +15,7 @@
 
 .home-section,
 .section {
-    width: 80%;
+    width: max(1000px, 80%);
 
     margin: 32px auto 16px;
     padding: min(32px, 1vw);
