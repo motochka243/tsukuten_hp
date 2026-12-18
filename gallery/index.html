@@ -1,62 +1,62 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
-    <title>天体写真 | 筑波大学天文研究会</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+        <title>天体写真 | 筑波大学天文研究会</title>
 
-    <link rel="stylesheet" href="../style.css">
-</head>
+        <link rel="stylesheet" href="../style.css">
+    </head>
 
-<body>
+    <body>
 
-    <div data-component="header"></div>
-
-
-    <main>
-
-        <!-- ヒーロー画像 -->
-        <section class="hero" aria-label="活動紹介">
-            <div class="hero-slides">
-                <img class="hero-slide is-active" src="../images/戦場ヶ原にて.jpeg" alt="戦場ヶ原での観望風景">
-            </div>
-            <div class="hero-overlay scroll-reveal">
-                <h1>天体写真</h1>
-            </div>
-        </section>
+        <div data-component="header"></div>
 
 
-        <section class="section scroll-reveal">
-            <p>会員が撮影した天体写真をご覧ください！写真をタップすると拡大できます。</p>
+        <main>
+
+            <!-- ヒーロー画像 -->
+            <section class="hero" aria-label="活動紹介">
+                <div class="hero-slides">
+                    <img class="hero-slide is-active" src="../images/戦場ヶ原にて.jpeg" alt="戦場ヶ原での観望風景">
+                </div>
+                <div class="hero-overlay scroll-reveal">
+                    <h1>天体写真</h1>
+                </div>
+            </section>
+
+
+            <section class="section scroll-reveal">
+                <p>会員が撮影した天体写真をご覧ください！写真をタップすると拡大できます。</p>
                 <p>撮影に使用した機材は<a href="../equipment/">こちら</a>からご確認ください。</p>
-        </section>
+            </section>
 
-        <section class="section">
-            <h2 class="section-title scroll-reveal">写真ギャラリー</h2>
+            <section class="section">
+                <h2 class="section-title scroll-reveal">写真ギャラリー</h2>
 
-            <p class="gallery-status scroll-reveal" role="status" aria-live="polite">写真を読み込み中...</p>
-            <div class="picture-panels"></div>
-        </section>
+                <p class="gallery-status scroll-reveal" role="status" aria-live="polite">写真を読み込み中...</p>
+                <div class="picture-panels"></div>
+            </section>
 
-        <dialog class="picture-dialog scroll-reveal" aria-labelledby="picture-dialog-title">
+            <dialog class="picture-dialog scroll-reveal" aria-labelledby="picture-dialog-title">
             <form method="dialog">
                 <button class="picture-dialog-close" aria-label="閉じる">×</button>
             </form>
             <img class="picture-dialog-image" src="" alt="">
             <h2 id="picture-dialog-title">タイトル</h2>
             <p>解説文</p>
-        </dialog>
+            </dialog>
 
-    </main>
+        </main>
 
 
-    <div data-component="footer"></div>
+        <div data-component="footer"></div>
 
-    <script src="../common.js"></script>
-    <script src="gallery.js"></script>
-</body>
+        <script src="../common.js"></script>
+        <script src="gallery.js"></script>
+    </body>
 </html>
