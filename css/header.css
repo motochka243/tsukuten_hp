@@ -38,8 +38,9 @@
 .logo img {
     display: block;
 
-    width: 100px;
+    width: 210px;
     height: auto;
+    margin-left: 8px;
 
     object-fit: contain;
 }

@@ -41,9 +41,11 @@
 .footer-logo img {
     display: block;
 
-    width: 300px;
+    width: 200px;
     height: auto;
     color: #fff;
+
+    margin-left: -5px;
 }
 
 
