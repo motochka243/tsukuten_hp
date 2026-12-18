@@ -224,6 +224,7 @@
 
     .logo img {
         width: min(210px, 70vw);
+        height: auto;
     }
 
     .hamburger {
@@ -371,7 +372,7 @@
     ----------------------------------------- */
 
     .footer-logo img {
-        width: 240px;
+        width: 200px;
     }
 
 
@@ -391,31 +392,14 @@
     ----------------------------------------- */
 
     .footer-sns-links {
-        margin-top: 20px;
-
+        align-self: flex-start;
+        margin: 0;
         gap: 14px;
     }
 
     .footer-sns-links a {
+        width: 30px;
         height: 30px;
-    }
-
-
-    /* -----------------------------------------
-       サイトリンク
-    ----------------------------------------- */
-
-    .footer-links {
-        align-self: flex-start;
-
-        flex-direction: row;
-        flex-wrap: wrap;
-
-        gap: 10px 24px;
-    }
-
-    .footer-links a {
-        font-size: 13px;
     }
 
 
